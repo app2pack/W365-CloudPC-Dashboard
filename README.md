@@ -6,7 +6,7 @@ A single-file, read-only dashboard for your **Windows 365 Cloud PCs**. It pulls 
 - **Read-only.** It only reads data. It never changes a Cloud PC.
 - **Private.** The page is served on `127.0.0.1` only. Nothing is written to disk, and credentials are never stored in the script.
 
-Created by **Vigneshwaran**
+Created by **Vigneshwaran** - **Windows 365 MVP**
 
 ![Dashboard overview](docs/overview.gif)
 
