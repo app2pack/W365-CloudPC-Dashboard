@@ -25,6 +25,7 @@ Created by **Vigneshwaran** - **Windows 365 MVP**
 | **Right-sizing** | Usage category (Rightsized / Underutilized / Oversized / Undersized) and the recommended size. |
 | **Actions** | Cloud PC device actions and bulk batches (restart, resize, reprovision, restore...), with a status bar like the Intune page. |
 | **Frontline Licences** | Frontline / shared-use licences owned versus claimed per plan, with utilization. |
+| **Cloud Apps** | Apps published from Cloud PCs for app-only sessions (Frontline shared): publish status, whether users can open each app, and the provisioning policy it belongs to. |
 | **Resilience (DR)** | Cross-region disaster recovery health, backup status and outages. |
 | **Configuration** | Provisioning policies, on-premises network connections (with health checks) and device images (with expiry). |
 | **Audit Log** | Who changed what in the last 30 days. |
@@ -186,7 +187,7 @@ Example: `PORT=9000 python3 W365-CloudPC-Dashboard-v1.0.py`
 - **Not Used tab:** pick 20 / 30 / 45 / 60 / 90 days or type a custom value.
 - **Reports load on demand.** Each report tab fetches its data the first time you open it. Use **Refresh** in the header to reload everything.
 - **Export:** every table has **Excel** (colour graded) and **CSV** buttons. Exports contain exactly what the filters show.
-- **Report assistant:** click the chat button, pick an option or type a request. Examples: `not used for 45 days`, `grace period within 7 days excel`, `cloud pcs for ava`, `by plan`, `failed actions`, `right sizing`, `licence usage excel`.
+- **Report assistant:** click the chat button, pick an option or type a request. Examples: `not used for 45 days`, `grace period within 7 days excel`, `cloud pcs for ava`, `by plan`, `failed actions`, `right sizing`, `licence usage excel`, `cloud apps`.
 - **API check:** shows which Microsoft report endpoints answer for your tenant. Share this table when something shows "report not available".
 - **Theme:** green light theme with a dark mode toggle.
 
