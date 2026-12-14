@@ -56,7 +56,13 @@ python --version      # Windows (or: py --version)
 
 ## Quick start
 
-Download `W365-CloudPC-Dashboard-v1.0.py`, open a terminal in the folder that contains it, and run it.
+## Download
+
+[![Latest release](https://img.shields.io/github/v/release/app2pack/W365-CloudPC-Dashboard?color=2E7D32&label=release)](https://github.com/app2pack/W365-CloudPC-Dashboard/releases/latest)
+
+Get the script from the [latest release](https://github.com/app2pack/W365-CloudPC-Dashboard/releases/latest), or the [v1.0.0 release](https://github.com/app2pack/W365-CloudPC-Dashboard/releases/tag/v1.0.0) directly.
+
+open a terminal in the folder that contains it, and run it.
 
 ### macOS (Terminal)
 
