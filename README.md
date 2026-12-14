@@ -218,6 +218,7 @@ Example: `PORT=9000 python3 W365-CloudPC-Dashboard-v1.0.py`
 
 ## Notes
 
+- **Do not test in your production environment directly. Test with care.**
 - Uses Microsoft Graph **beta** endpoints for Cloud PC reports (`/beta/deviceManagement/virtualEndpoint/`). Beta endpoints can change without notice.
 - Microsoft is moving Windows 365 reports from `cloudPcReports` (`/reports/`) to `cloudPcReport` (`/report/`); the old path is deprecated from 31 December 2026. The dashboard tries both paths automatically, and the **API check** shows you which one your tenant uses.
 - Report column names follow Microsoft's documentation; the tables adapt to whatever columns your tenant returns.
